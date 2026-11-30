@@ -58,6 +58,7 @@
  - [Most JavaScript Interview Q/A (interviewbit.com)](https://www.interviewbit.com/javascript-interview-questions/)
  - [JavaScript Interview Questions & Answers (github.com)](https://github.com/sudheerj/javascript-interview-questions)
  - [Javascript Interview Handbook Q/A (frontendinterviewhandbook.com)](https://frontendinterviewhandbook.com/en/javascript-questions/)
+ - [JavaScript Output Questions, playable (github.com)](https://github.com/yash-12-git/javascript-output-questions)
 
  ---
 ## 🔮 React.js Basic Practice
@@ -126,6 +127,7 @@
  - [HTML/CSS/Javascript Problem Practice (acefrontend.com)](https://www.acefrontend.com/)
  - [CSS Specific Problem Practice (cssbattle.dev)](https://cssbattle.dev/)
  - [Project Based Problem Practice (frontendmentor.io)](https://www.frontendmentor.io/challenges)
+ - [JavaScript Output & Debugging Practice (jsprep.pro)](https://jsprep.pro/)
 
   ---
 
